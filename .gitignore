@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+
+# images and outputs
+*.bmp
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.npy
+*.npz
+output/
+seamfix_out/
+images/
